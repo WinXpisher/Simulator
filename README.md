@@ -1,4 +1,4 @@
-# **Імітаційне середовище розподілу ресурсів на методи/Simulation environment for resource allocation across methods** 
+# **Симулятор розподілу задач на ресурси/The task-to-resource allocation simulator** 
 
 <!-- TOC -->
 - [English](#english)
